@@ -1,0 +1,134 @@
+body {
+	margin: 0;
+	min-height: 100vh;
+}
+
+/* Homepage: full-page portrait with the About panel over it */
+body:has(.home) {
+	background-image: url('/Elliot Woods - July 2018.png');
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center top 80px;
+	background-color: #d9d9d9;
+}
+
+.about {
+	background: rgba(255, 255, 255, 0.8);
+	margin: 30px;
+	padding: 30px;
+	max-width: 700px;
+}
+
+@media (min-width: 600px) {
+	.about {
+		position: absolute;
+		bottom: 0;
+	}
+}
+
+/* Writings */
+main.writings {
+	max-width: 700px;
+	margin: 0 auto;
+	padding: 48px 24px 96px;
+}
+
+.writings h1 {
+	margin-bottom: 8px;
+	text-wrap: balance;
+}
+
+.writings time {
+	display: block;
+	color: #6c757d;
+}
+
+.writings-list {
+	list-style: none;
+	margin: 32px 0 0;
+	padding: 0;
+}
+
+.writings-list li {
+	padding: 20px 0;
+	border-top: 1px solid #dee2e6;
+}
+
+.writings-list h2 {
+	margin: 0 0 4px;
+	font-size: 1.35rem;
+}
+
+.writings-list p {
+	margin: 8px 0 0;
+}
+
+.article-body {
+	margin-top: 32px;
+	color: #333;
+	font-size: 1.125rem;
+	line-height: 1.7;
+	overflow-wrap: break-word;
+}
+
+.article-body strong {
+	font-weight: 700;
+	color: #1a1a1a;
+}
+
+.article-body p,
+.article-body ul,
+.article-body ol,
+.article-body blockquote,
+.article-body pre {
+	margin-bottom: 1.25em;
+}
+
+.article-body h2,
+.article-body h3,
+.article-body h4 {
+	margin: 1.75em 0 0.6em;
+}
+
+.article-body blockquote {
+	padding-left: 20px;
+	border-left: 3px solid #ced4da;
+}
+
+.article-body figure {
+	margin: 2.25em 0;
+}
+
+.article-body figure img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.article-body figcaption {
+	margin-top: 8px;
+	font-size: 0.9rem;
+	color: #6c757d;
+}
+
+.article-body iframe {
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	border: 0;
+}
+
+@media (min-width: 600px) {
+	.article-body .columns {
+		display: flex;
+		gap: 24px;
+	}
+
+	.article-body .column {
+		flex: 1;
+		min-width: 0;
+	}
+}
+
+.article-back {
+	margin-top: 48px;
+}
